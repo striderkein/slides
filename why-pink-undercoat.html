@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>なぜピンクに塗るのか</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700;900&display=swap');
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: #000;
+    color: #fff;
+    font-family: 'Noto Serif JP', '游明朝', 'Yu Mincho', serif;
+    overflow: hidden;
+    width: 100vw;
+    height: 100vh;
+    cursor: none;
+    user-select: none;
+  }
+
+  .card {
+    display: none;
+    position: absolute;
+    inset: 0;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+  .card.active {
+    display: flex;
+  }
+
+  /* 黒背景・白文字（通常） */
+  .card.normal {
+    background: #000;
+    color: #fff;
+  }
+
+  /* 白背景・黒文字（反転） */
+  .card.invert {
+    background: #fff;
+    color: #000;
+  }
+
+  /* 赤背景・白文字 */
+  .card.red {
+    background: #8b0000;
+    color: #fff;
+  }
+
+  .main-text {
+    font-weight: 900;
+    font-size: clamp(52px, 12vw, 140px);
+    line-height: 1.15;
+    text-align: center;
+    letter-spacing: 0.05em;
+  }
+
+  .sub-text {
+    font-weight: 400;
+    font-size: clamp(16px, 3vw, 32px);
+    text-align: center;
+    letter-spacing: 0.2em;
+    margin-top: 0.6em;
+    opacity: 0.85;
+  }
+
+  .small-text {
+    font-weight: 400;
+    font-size: clamp(13px, 2.2vw, 22px);
+    text-align: center;
+    letter-spacing: 0.18em;
+    line-height: 2;
+    opacity: 0.9;
+  }
+
+  /* 縦書き */
+  .vertical {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    font-weight: 900;
+    font-size: clamp(48px, 10vw, 120px);
+    letter-spacing: 0.1em;
+    line-height: 1.4;
+  }
+
+  /* 細い区切り線（たまに使う） */
+  .rule {
+    width: 1px;
+    height: 60px;
+    background: currentColor;
+    margin: 24px auto;
+    opacity: 0.4;
+  }
+</style>
+</head>
+<body>
+
+<!-- カード定義 -->
+<!-- type: normal / invert / red -->
+<!-- dur: 表示時間(ms) -->
+
+<div class="card normal" data-dur="500">
+  <div class="main-text">緑</div>
+</div>
+
+<div class="card invert" data-dur="200">
+  <div class="main-text">光</div>
+</div>
+
+<div class="card normal" data-dur="500">
+  <div class="main-text">吸収</div>
+</div>
+
+<div class="card invert" data-dur="180">
+  <div class="main-text">消滅</div>
+</div>
+
+<div class="card normal" data-dur="700">
+  <div class="main-text">赤・青</div>
+  <div class="sub-text">奪われる</div>
+</div>
+
+<div class="card invert" data-dur="160">
+  <div class="main-text">補色</div>
+</div>
+
+<div class="card red" data-dur="400">
+  <div class="main-text">発色、死す</div>
+</div>
+
+<div class="card normal" data-dur="200">
+  &nbsp;
+</div>
+
+<div class="card normal" data-dur="600">
+  <div class="main-text">ピンク</div>
+</div>
+
+<div class="card invert" data-dur="200">
+  <div class="main-text">隠蔽</div>
+</div>
+
+<div class="card normal" data-dur="550">
+  <div class="main-text">緑を覆う</div>
+</div>
+
+<div class="card invert" data-dur="180">
+  <div class="main-text">補給</div>
+</div>
+
+<div class="card normal" data-dur="600">
+  <div class="main-text">赤を与える</div>
+</div>
+
+<div class="card invert" data-dur="160">
+  <div class="main-text">遮断</div>
+</div>
+
+<div class="card normal" data-dur="700">
+  <div class="main-text">紫、蘇る</div>
+</div>
+
+<div class="card normal" data-dur="200">
+  &nbsp;
+</div>
+
+<div class="card invert" data-dur="800">
+  <div class="vertical">補色的存在</div>
+</div>
+
+<div class="card normal" data-dur="200">
+  &nbsp;
+</div>
+
+<div class="card normal" data-dur="1200">
+  <div class="small-text">
+    緑は<br>
+    紫の発色に必要な<br>
+    「赤と青の光」を奪う<br>
+    補色的存在
+  </div>
+</div>
+
+<div class="card invert" data-dur="200">
+  &nbsp;
+</div>
+
+<div class="card normal" data-dur="1200">
+  <div class="small-text">
+    ピンクはその緑を隠蔽しつつ<br>
+    赤系の光を補給する
+  </div>
+</div>
+
+<div class="card normal" data-dur="200">
+  &nbsp;
+</div>
+
+<div class="card invert" data-dur="1400">
+  <div class="small-text">
+    紫本来の発色を<br>
+    引き出す<br>
+    ブースター層として機能する
+  </div>
+</div>
+
+<div class="card normal" data-dur="300">
+  &nbsp;
+</div>
+
+<div class="card normal" data-dur="99999">
+  <div class="rule"></div>
+  <div class="main-text" style="font-size:clamp(32px,7vw,80px);font-weight:400;letter-spacing:0.3em;">なぜピンクに塗るのか</div>
+  <div class="rule"></div>
+</div>
+
+<script>
+  const cards = Array.from(document.querySelectorAll('.card'));
+  let current = 0;
+  let timer = null;
+
+  function show(idx) {
+    if (idx >= cards.length) idx = 0;
+    cards.forEach(c => c.classList.remove('active'));
+    cards[idx].classList.add('active');
+    current = idx;
+
+    const dur = parseInt(cards[idx].dataset.dur) || 500;
+    clearTimeout(timer);
+    if (dur < 99999) {
+      timer = setTimeout(() => show(current + 1), dur);
+    }
+  }
+
+  show(0);
+
+  document.addEventListener('click', () => {
+    clearTimeout(timer);
+    show(current + 1 >= cards.length ? 0 : current + 1);
+  });
+  document.addEventListener('keydown', e => {
+    if (e.code === 'Space' || e.code === 'ArrowRight') {
+      e.preventDefault();
+      clearTimeout(timer);
+      show(current + 1 >= cards.length ? 0 : current + 1);
+    } else if (e.code === 'ArrowLeft') {
+      e.preventDefault();
+      clearTimeout(timer);
+      show(Math.max(0, current - 1));
+    }
+  });
+</script>
+</body>
+</html>
